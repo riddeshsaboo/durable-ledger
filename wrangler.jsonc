@@ -1,0 +1,13 @@
+{
+  "name": "durable-ledger",
+  "main": "src/index.js",
+  "compatibility_date": "2026-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ledger-db",
+      "database_id": "4bcd802b-a022-48d9-bdd2-ecc3c64e9e54"
+    }
+  ]
+}
+
